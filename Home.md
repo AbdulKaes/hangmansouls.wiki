@@ -6,4 +6,3 @@ For many years I dreamed about being a game developer and create my own game. I 
 The Idea came, when in my web development game they gave me the assignment to program a hangman game. At first I wanted to create a normal hangman game, but at the end I said "You know what, I'm going to create something better: a **souls-like hangman game**"
 
 ...
-
